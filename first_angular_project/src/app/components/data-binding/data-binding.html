@@ -1,0 +1,20 @@
+ <p>data-binding works!</p>
+  <table>
+   <tr>
+     <td>Course Name</td>
+     <!-- one-way data binding  means we are binding the value of the variable to the UI (means in ts we declare here we are showing in html one way) its also called interpolation-->
+     <td>{{ couserseName }}</td>
+     <td>{{ Name }}</td>
+
+     <!-- one-way data binding -->
+     <!--here the couserseName is bound to the input field means in the input tag we place the in ny square bracket [value] ="" inside the parathesis we store the variable -->
+     <td><input type="text" [value]="couserseName" /></td>
+
+     <!-- two-way data binding we are getting the ts and when we change in the Ui the vraibles values also store what we change and also shown in UI the changed value (if you dont understand it run the program or see the video in youtube ) -->
+
+     <!-- how we are acheuive is by using the[(ngModel) ="name of the variable"  we have to import the formmodule  to use the ngModel and ngmodel help us to chnage the value of the varabile and store the changed value and we see the changedvalue in UI -->
+      <td><input type="text" [(ngModel)]="couserseName" /></td>
+   </tr>
+
+
+

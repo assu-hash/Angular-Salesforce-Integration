@@ -1,0 +1,29 @@
+<p>dynamic-css-class works!</p>
+
+
+<!-- why here three div means we want like box shpae thats why  -->
+<div class="row">
+    <div class="col-3">
+        <!--its ngClass to add or remove css class  -->
+        <!-- here we are creating a div with a dynamic background color -->
+        <div class="p-4" [ngClass]="className">
+            Div 1
+        </div>
+    </div>
+    <div class="col-2">
+        <!-- here we are creating an input field to change the CSS class by dynamic we know ngmodel is two-way binding and show the current value  -->
+        <input type="text" class="form-control" [(ngModel)]="className">
+    </div>
+
+    <div class="col-3">
+        <button class="btn" (click)="IsActive = !IsActive"
+         [ngClass]="IsActive == true ? 'btn-success' : 'btn-danger'" >Status</button>
+           
+    </div>
+    <!--to apply css style ngStyle will be have like inline styles  -->
+    <div class="col-3">
+        <div class="p-4" [ngStyle]="myStyle">
+            Div 2
+        </div>
+
+</div>

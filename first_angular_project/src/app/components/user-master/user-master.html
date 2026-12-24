@@ -1,0 +1,74 @@
+
+<!-- we two types of forms one is template-driven and the other is reactive
+  template-driven form is  we use ngmodel is called template form and the requried min and disable button and  and showing the vailadtion checking it its simple watch the video in youtube-->
+
+  <!-- reactive Form all the things we achecive in reactive form we can also do in template form the only difference is that in reactive form we have more control over the form and its validation and  the main reason is by default we can do thing in reactive forms but in template form if we want to acheive same thing we have to write some code and all the vaildation and requried we doing in the reactive form by the ts and new FormController(mention here vaildation) -->
+
+<div class="container-fluid py-5" style="min-height: 100vh; background: linear-gradient(135deg, #eef2ff 0%, #f8fafc 55%, #e0f2fe 100%);">
+  <div class="row justify-content-center">
+    <div class="col-12 col-md-10 col-lg-8 col-xl-7">
+      <div class="card border-0 shadow-lg overflow-hidden" style="border-radius: 1.25rem;">
+        <div class="card-header border-0 text-white px-4 px-md-5 py-4" style="background: linear-gradient(120deg, #4338ca, #2563eb);">
+          <div class="d-flex align-items-center gap-3">
+            <div class="rounded-circle d-flex align-items-center justify-content-center bg-white text-primary fw-bold"
+              style="width: 3rem; height: 3rem; font-size: 1.25rem;">+</div>
+            <div>
+              <h1 class="h3 fw-bold mb-1">Create your account</h1>
+              <p class="mb-0 text-white-50">Register your details to get started.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-body p-4 p-md-5">
+          <form>
+            <div class="row g-4">
+              <div class="col-12 col-md-6">
+                <label for="id" class="form-label fw-semibold">User ID</label>
+                <input type="number" [(ngModel)]="UserObj.id" class="form-control form-control-lg" id="id" name="id" placeholder="Enter user ID">
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="name" class="form-label fw-semibold">Full name</label>
+                <input type="text" [(ngModel)]="UserObj.name" class="form-control form-control-lg" id="name" name="name" placeholder="e.g. Alex Morgan" required>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="username" class="form-label fw-semibold">Username</label>
+                <input type="text" [(ngModel)]="UserObj.username" class="form-control form-control-lg" id="username" name="username" placeholder="Choose a username" required>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="email" class="form-label fw-semibold">Email address</label>
+                <input type="email" [(ngModel)]="UserObj.email" class="form-control form-control-lg" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+
+              <div class="col-12">
+                <label for="password" class="form-label fw-semibold">Password</label>
+                <input type="password" [(ngModel)]="UserObj.password" class="form-control form-control-lg" id="password" name="password" placeholder="Create a password" required>
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="city" class="form-label fw-semibold">City</label>
+                <input type="text" [(ngModel)]="UserObj.city" class="form-control form-control-lg" id="city" name="city" placeholder="Your city">
+              </div>
+
+              <div class="col-12 col-md-6">
+                <label for="state" class="form-label fw-semibold">State</label>
+                <input type="text" [(ngModel)]="UserObj.State" class="form-control form-control-lg" id="state" name="State" placeholder="Your state">
+              </div>
+
+              <div class="col-12 pt-2">
+                <button type="submit" class="btn btn-primary btn-lg w-100 fw-semibold shadow-sm"
+                  style="background: linear-gradient(120deg, #4338ca, #2563eb); border: 0;">
+                  Create Account
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <p class="text-center text-secondary small mt-4 mb-0">Your information will be kept private and secure.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

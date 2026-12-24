@@ -1,0 +1,25 @@
+<p>signal works!</p>
+<div class="container">
+   
+    <!-- <p> CouserName => {{couserName}}</p> -->
+    
+   <!-- here the couserName is signal we access by method -->
+
+   <!-- if we write{{couserName}} then it will show the singal(name)  -->
+
+    <p>Course Name: {{ couserName() }}</p>
+    <p>Roll No: {{ rollNo() }}</p>
+
+    <!-- if we try to show the student()  only then it will show the student[object Object] -->
+    <p>Student Name: {{ Student().name}}</p>
+
+    <!-- it show the all the list of the cityList but if we want to see one then try to access by index example {{cityList()[0]}} -->
+    <p>CityName: {{cityList()}}</p>
+
+
+    <!-- how to change the singal  let supoose we create button to change the value -->
+
+    <div class="d-flex justify-content-center align-items-center mt-3">
+        <button class="btn btn-primary" (click)="ChangeCouser()">Change Course Name</button>
+
+</div>

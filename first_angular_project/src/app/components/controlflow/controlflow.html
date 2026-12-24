@@ -1,0 +1,54 @@
+<div class="class-3">
+    <input type="checkbox" [(ngModel)]="isOfferAvailable" /> Do you have Offer
+</div>
+
+@if (isOfferAvailable) {
+<div class="class-3">
+    <input type="text" placeholder="Enter your Offer" />
+</div>
+}
+
+
+
+    <div class="class-3">
+        <ul>
+            @for(item of discountdata;track $index){
+            <li>{{item}}</li>
+
+            }
+        </ul>
+    </div>
+
+ 
+
+   @for(item of listdata;track $index) {
+    <button class="btn btn-primary m-2">{{item}}</button>
+    }
+
+
+
+
+
+
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>City</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for(item of tableData;track $index) {
+        <tr>
+            <td>{{item.name}}</td>
+            <td>{{item.age}}</td>
+            <td>{{item.city}}</td>
+            <td [ngClass]="item.status == 'Active' ? 'bg-success' : 'bg-danger'">
+                {{item.status}}
+            </td>
+        </tr>
+        }
+    </tbody>

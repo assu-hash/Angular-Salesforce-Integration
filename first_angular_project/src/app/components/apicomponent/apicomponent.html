@@ -1,0 +1,22 @@
+<!-- <p>apicomponent works!</p> -->
+<div class="class-3">
+    <ul>
+        @for (item of UserList(); track $index){
+            <li>{{ item.name }} - {{ item.email }} ---{{ item.phone }}</li>
+        }
+    </ul>
+
+    <button (click)="getALLUser()">getallUser</button>
+
+    <br><br>
+    <br>
+    <div class="class-3">
+         <input type="text" [(ngModel)]="newUser.id" placeholder="Enter user ID" name ="id">
+    <input type="text" [(ngModel)]="newUser.name" placeholder="Enter user name" name="name">
+    <input type="text" [(ngModel)]="newUser.email" placeholder="Enter user email" name="email">
+    <input type="text" [(ngModel)]="newUser.phone" placeholder="Enter user phone" name="phone">
+    <button (click)="postTheUser()">Post User</button>
+    </div>
+
+   
+</div>
