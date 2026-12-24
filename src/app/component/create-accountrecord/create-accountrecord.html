@@ -1,0 +1,38 @@
+<section class="container-fluid px-0">
+  <header class="mb-4">
+    <p class="small text-uppercase text-primary fw-semibold mb-2">Salesforce / Accounts</p>
+    <h1 class="h2 fw-semibold mb-2">Create Account</h1>
+    <p class="text-secondary mb-0">Enter the account details below.</p>
+  </header>
+
+  <div class="border rounded-2 bg-white p-3 p-md-4">
+    <div class="row g-3">
+      <div class="col-12 col-md-6">
+        <label class="form-label fw-semibold" for="account-name">Account Name</label>
+        <input #name id="account-name" class="form-control" placeholder="Account Name">
+      </div>
+
+      <div class="col-12 col-md-6">
+        <label class="form-label fw-semibold" for="account-number">Account Number</label>
+        <input #accNumber id="account-number" class="form-control" placeholder="Account Number">
+      </div>
+
+      <div class="col-12 col-md-6">
+        <label class="form-label fw-semibold" for="industry">Industry</label>
+        <input #industry id="industry" class="form-control" placeholder="Industry">
+      </div>
+
+      <div class="col-12 col-md-6">
+        <label class="form-label fw-semibold" for="annual-revenue">Annual Revenue</label>
+        <input #revenue id="annual-revenue" class="form-control" type="number" placeholder="Annual Revenue">
+      </div>
+    </div>
+
+    <div class="d-flex justify-content-end mt-4">
+      <button class="btn btn-primary px-4" type="button"
+        (click)="createAccount(name.value, accNumber.value, industry.value, revenue.value)">
+        Create Account
+      </button>
+    </div>
+  </div>
+</section>

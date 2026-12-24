@@ -1,0 +1,26 @@
+<div class="container-fluid">
+	<div class="row min-vh-100">
+		<aside class="col-12 col-md-3 col-lg-2 bg-dark text-white p-3">
+			<a class="d-flex align-items-center mb-4 text-white text-decoration-none" href="#overview">
+				<span class="fs-5 fw-semibold">Salesforce CRM</span>
+			</a>
+
+			<nav class="nav nav-pills flex-column gap-1 mb-4" aria-label="Home navigation">
+				<a class="nav-link text-white" routerLink="/">Home</a>
+			</nav>
+
+			<div class="small text-uppercase text-secondary fw-semibold mb-2">Workspace</div>
+			<nav class="nav nav-pills flex-column gap-1" aria-label="Main navigation">
+				<a class="nav-link active" href="#accounts" routerLink="getallcontacts">Accounts</a>
+				<a class="nav-link text-white" href="#get-account" routerLink="getById">getAccount</a>
+				<a class="nav-link text-white" href="#delete-account" routerLink="deleteAccountRecord">Delete</a>
+				<a class="nav-link text-white" href="#create-account" routerLink="createAccountRecord">Create Account</a>
+			</nav>
+
+		</aside>
+
+		<main class="col-12 col-md-9 col-lg-10 p-3 p-md-4">
+			<router-outlet></router-outlet>
+		</main>
+	</div>
+</div>
